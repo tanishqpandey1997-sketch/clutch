@@ -1,0 +1,17 @@
+/* Clutch legal pages: same tokens as the app (paper, ink, indigo, lime; Inter + JetBrains Mono). */
+:root { --ink: #000; --paper: #fff; --graphite: #595959; --mist: #e2e2e2; --indigo: #4d49fc; --lime: #e4ff97; --panel: #f2f2f2; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.55 'figmaSans', Inter, system-ui, -apple-system, sans-serif; letter-spacing: -0.11px; }
+main { max-width: 680px; margin: 0 auto; padding: max(32px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) 64px max(20px, env(safe-area-inset-left)); }
+.brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 22px; letter-spacing: -1px; color: var(--ink); text-decoration: none; margin-bottom: 32px; }
+.brand b { color: var(--indigo); }
+.mark { width: 30px; height: 30px; border-radius: 9px; background: var(--indigo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M22.6 10.4A8.2 8.2 0 1 0 22.6 21.6' fill='none' stroke='%23fff' stroke-width='4.4' stroke-linecap='round'/%3E%3Ccircle cx='17.4' cy='16' r='3.8' fill='%23e4ff97'/%3E%3C/svg%3E") center/100% no-repeat; }
+.eyebrow { font: 400 12px/1.3 'figmaMono', 'JetBrains Mono', monospace; letter-spacing: .48px; text-transform: uppercase; color: var(--graphite); margin: 0; }
+h1 { font-size: clamp(36px, 8vw, 56px); line-height: 1.05; letter-spacing: -1.2px; font-weight: 600; margin: 8px 0 16px; text-wrap: balance; }
+h2 { font-size: 24px; line-height: 1.3; letter-spacing: -.24px; font-weight: 600; margin: 40px 0 8px; }
+h3 { font-size: 18px; font-weight: 600; margin: 24px 0 4px; }
+.lede { font-size: 19px; background: var(--lime); border-radius: 16px; padding: 18px 20px; }
+p, li { color: #1d1d1d; } ul { padding-left: 20px; } li { margin: 6px 0; }
+a { color: var(--indigo); }
+.mail { font-family: 'JetBrains Mono', monospace; font-size: 15px; background: var(--panel); border-radius: 8px; padding: 2px 8px; user-select: all; overflow-wrap: anywhere; }
+.foot { margin-top: 40px; }

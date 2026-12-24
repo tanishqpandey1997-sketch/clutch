@@ -1,0 +1,19 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json",
+    "location": "asia-south1"
+  },
+  "auth": {
+    "providers": {
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "Clutch",
+        "supportEmail": "tanishqpandey1997@gmail.com",
+        "authorizedRedirectUris": [
+          "https://clutch-app-261127.firebaseapp.com/__/auth/handler"
+        ]
+      }
+    }
+  }
+}
